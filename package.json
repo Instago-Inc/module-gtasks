@@ -1,0 +1,17 @@
+{
+  "name": "@instago/gtasks",
+  "version": "1.0.1",
+  "description": "Module gtasks",
+  "main": "index.js",
+  "type": "commonjs",
+  "license": "SEE LICENSE IN LICENSE",
+  "keywords": [
+    "instago",
+    "gtasks"
+  ],
+  "files": [
+    "index.js",
+    "ReadMe.MD",
+    "LICENSE"
+  ]
+}

@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>gtasks Documentation</title>
+    <style>
+      body {
+        margin: 0;
+        padding: 48px 24px;
+        font-family: Arial, sans-serif;
+        background: #0f172a;
+        color: #e2e8f0;
+      }
+      main {
+        max-width: 760px;
+        margin: 0 auto;
+      }
+      h1 {
+        margin: 0 0 12px;
+        font-size: 28px;
+      }
+      .intro {
+        font-size: 16px;
+        color: #e2e8f0;
+      }
+      p {
+        margin: 0 0 16px;
+        color: #cbd5f5;
+      }
+      ul {
+        margin: 12px 0 0;
+        padding-left: 18px;
+      }
+      a {
+        color: #93c5fd;
+      }
+      .section {
+        margin-top: 28px;
+      }
+      .muted {
+        color: #94a3b8;
+        font-size: 14px;
+        margin: 6px 0 0;
+      }
+      .code {
+        background: #0b1220;
+        border: 1px solid #1e293b;
+        border-radius: 10px;
+        padding: 16px;
+        white-space: pre-wrap;
+        word-break: break-word;
+        font-size: 13px;
+        line-height: 1.5;
+        color: #e2e8f0;
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <h1>module/gtasks - V8 module</h1>
+      <p class="intro">Keep lightweight task lists in sync with your workflows using a small wrapper around Google Tasks. It is designed to fit neatly into automations that need a quick list, add, or complete step without extra ceremony.</p>
+      <p class="muted">Learn more at <a href="https://instago.ai" target="_blank" rel="noopener">https://instago.ai</a>.</p>
+      <div class="section">
+        <h2>Technical reference</h2>
+        <h1>module/gtasks - V8 module</h1>
+<p>Keep lightweight task lists in sync with your workflows using a small wrapper around Google Tasks. It is designed to fit neatly into automations that need a quick list, add, or complete step without extra ceremony.</p>
+<p>This module is part of the Instago V8 runtime ecosystem. Learn more at https://instago.ai.</p>
+<h2>Technical reference</h2>
+<p>Exports:</p>
+<ul>
+<li><code>lists({ maxResults?, scope? })</code></li>
+<li><code>listsCreate({ title, scope? })</code></li>
+<li><code>list({ tasklistId, maxResults?, scope? })</code></li>
+<li><code>add({ tasklistId, title, scope? })</code></li>
+<li><code>update({ tasklistId, taskId, title?, scope? })</code></li>
+<li><code>done({ tasklistId, taskId, scope? })</code></li>
+<li><code>undo({ tasklistId, taskId, scope? })</code></li>
+<li><code>remove({ tasklistId, taskId, scope? })</code></li>
+<li><code>clear({ tasklistId, scope? })</code></li>
+</ul>
+<p>Usage:</p>
+<pre class="code"><code>
+const gauth = require(&#x27;gauth@latest&#x27;);
+const gtasks = require(&#x27;gtasks@latest&#x27;);
+
+// Configure gauth before using gtasks (see gauth@latest for options).
+gauth.configure({ /* ... */ });
+</code></pre>
+<p>Configuration:</p>
+<ul>
+<li>This module does not read any env keys directly.</li>
+<li>Configure <code>gauth@latest</code> and pass <code>scope</code> to methods when needed. If omitted, the default scope is <code>tasks</code>.</li>
+</ul>
+<p>Examples:</p>
+<pre class="code"><code>
+const gtasks = require(&#x27;gtasks@latest&#x27;);
+
+await gtasks.lists({ maxResults: 50 });
+await gtasks.listsCreate({ title: &#x27;Inbox&#x27; });
+</code></pre>
+<pre class="code"><code>
+const gtasks = require(&#x27;gtasks@latest&#x27;);
+
+await gtasks.list({ tasklistId, maxResults: 50 });
+await gtasks.add({ tasklistId, title: &#x27;Task title&#x27; });
+await gtasks.update({ tasklistId, taskId, title: &#x27;New title&#x27; });
+await gtasks.done({ tasklistId, taskId });
+await gtasks.undo({ tasklistId, taskId });
+await gtasks.remove({ tasklistId, taskId });
+await gtasks.clear({ tasklistId });
+</code></pre>
+      </div>
+      
+    </main>
+  </body>
+</html>
