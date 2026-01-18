@@ -1,6 +1,6 @@
 {
   "name": "@instago/gtasks",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "Module gtasks",
   "main": "index.js",
   "type": "commonjs",

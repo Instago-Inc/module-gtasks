@@ -59,12 +59,12 @@
   <body>
     <main>
       <h1>module/gtasks - V8 module</h1>
-      <p class="intro">Keep lightweight task lists in sync with your workflows using a small wrapper around Google Tasks. It is designed to fit neatly into automations that need a quick list, add, or complete step without extra ceremony.</p>
+      <p class="intro">Keep lightweight task lists in sync with your workflows with a small Google Tasks helper. It is built for automations that need to list, create, and complete tasks without extra ceremony.</p>
       <p class="muted">Learn more at <a href="https://instago.ai" target="_blank" rel="noopener">https://instago.ai</a>.</p>
       <div class="section">
         <h2>Technical reference</h2>
         <h1>module/gtasks - V8 module</h1>
-<p>Keep lightweight task lists in sync with your workflows using a small wrapper around Google Tasks. It is designed to fit neatly into automations that need a quick list, add, or complete step without extra ceremony.</p>
+<p>Keep lightweight task lists in sync with your workflows with a small Google Tasks helper. It is built for automations that need to list, create, and complete tasks without extra ceremony.</p>
 <p>This module is part of the Instago V8 runtime ecosystem. Learn more at https://instago.ai.</p>
 <h2>Technical reference</h2>
 <p>Exports:</p>
@@ -111,7 +111,15 @@ await gtasks.remove({ tasklistId, taskId });
 await gtasks.clear({ tasklistId });
 </code></pre>
       </div>
-      
+      <div class="section">
+  <h2>Changelog</h2>
+  <h2>v1.0.1 - gtasks Stability Patch</h2>
+<p>This gtasks release synchronizes metadata so npm consumers see the latest patch and keeps the changelog discovery-friendly.</p>
+<h3>Changed</h3>
+<ul>
+<li>Bumped <code>package.json</code> metadata to v1.0.1 so dependency managers can pick up the latest gtasks release.</li>
+</ul>
+</div>
     </main>
   </body>
 </html>

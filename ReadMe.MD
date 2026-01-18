@@ -1,6 +1,6 @@
 # module/gtasks - V8 module
 
-Keep lightweight task lists in sync with your workflows using a small wrapper around Google Tasks. It is designed to fit neatly into automations that need a quick list, add, or complete step without extra ceremony.
+Keep lightweight task lists in sync with your workflows with a small Google Tasks helper. It is built for automations that need to list, create, and complete tasks without extra ceremony.
 
 This module is part of the Instago V8 runtime ecosystem. Learn more at https://instago.ai.
 

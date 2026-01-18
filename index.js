@@ -1,4 +1,4 @@
-// Google Tasks helper using gauth@1.0.0 and Tasks API.
+// Google Tasks helper using gauth@latest and Tasks API.
 //
 // API (selected):
 // - lists({ maxResults?, scope? })
@@ -12,10 +12,10 @@
 // - clear({ tasklistId, scope? })
 
 (function() {
-  const httpx = require('http@1.0.0');
-  const auth = require('auth@1.0.0');
-  const gauth = require('gauth@1.0.0');
-  const qs = require('qs@1.0.0');
+  const httpx = require('http@latest');
+  const auth = require('auth@latest');
+  const gauth = require('gauth@latest');
+  const qs = require('qs@latest');
 
   const TASKS_BASE = 'https://tasks.googleapis.com/tasks/v1';
   const DEFAULT_SCOPE = ['tasks'];
